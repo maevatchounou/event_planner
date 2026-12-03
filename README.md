@@ -15,6 +15,9 @@ La page est composée de plusieurs sections clés :
 *   **Formulaire de contact :** Moyen de contacter le prestataire.
 *   **Pied de page (Footer) :** Informations légales et liens.
 
+## Aperçu de l'application
+![Aperçu de l'application](./apercu.png)
+
 ## Objectifs d'Apprentissage
 
 À la fin de ce projet, les compétences suivantes sont mises en pratique :
@@ -23,6 +26,7 @@ La page est composée de plusieurs sections clés :
 2.  **Syntaxe JSX :** Écrire des éléments d'interface utilisateur (titres, paragraphes, listes, boutons) en utilisant JSX.
 3.  **Rendu Dynamique :** Afficher du contenu (témoignages, catégories, fonctionnalités) à partir de sources de données de manière dynamique.
 4.  **HTML Sémantique :** Utiliser des balises appropriées (`<header>`, `<div>`, `<h1>`, etc.) pour garantir l'ergonomie et optimiser le référencement (SEO).
+
 
 ## Technologies Utilisées
 
